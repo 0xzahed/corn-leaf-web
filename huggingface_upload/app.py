@@ -212,7 +212,7 @@ demo = gr.Interface(
     title="🌽 Corn Leaf Disease Detection",
     description="Upload a corn leaf image to detect disease. Supports: Common Rust, Corn Leaf Blight, Gray Leaf Spot, Healthy, MCMV",
     article="**Developer:** Abu Zahed (221-15-4716) | CSE, Daffodil International University",
-    allow_flagging="never"
+    flagging_mode="never"
 )
 
 if __name__ == "__main__":
